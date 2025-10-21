@@ -1,0 +1,53 @@
+        [20251021145950] ERROR: POST http://localhost:7124/api/v1/auth/login
+        Message: OLE IDispatch exception code 0 from msxml6.dll: El servidor devolvió una respuesta no válida o no reconocida
+..
+        ----------------------------------------        [20251021150210] ERROR: POST http://localhost:7124/api/v1/auth/login
+        Message: OLE IDispatch exception code 0 from msxml6.dll: El servidor devolvió una respuesta no válida o no reconocida
+..
+        ----------------------------------------        [20251021150421] ERROR: POST http://localhost:7124/api/v1/auth/login
+        Message: OLE IDispatch exception code 0 from msxml6.dll: El servidor devolvió una respuesta no válida o no reconocida
+..
+        ----------------------------------------        [20251021150430] ERROR: POST http://localhost:7124/api/v1/auth/login
+        Message: OLE IDispatch exception code 0 from msxml6.dll: El servidor devolvió una respuesta no válida o no reconocida
+..
+        ----------------------------------------        [20251021150453] ERROR: POST http://localhost:7124/api/v1/auth/login
+        Message: OLE IDispatch exception code 0 from msxml6.dll: El servidor devolvió una respuesta no válida o no reconocida
+..
+        ----------------------------------------        [20251021151044] ERROR: POST http://localhost:7124/api/v1/auth/login
+        Message: OLE IDispatch exception code 0 from msxml6.dll: El servidor devolvió una respuesta no válida o no reconocida
+..
+        ----------------------------------------        [20251021151140] ERROR: POST http://localhost:7124/api/v1/auth/login
+        Message: OLE IDispatch exception code 0 from msxml6.dll: El servidor devolvió una respuesta no válida o no reconocida
+..
+        ----------------------------------------        [20251021151845] ERROR: POST http://localhost:7124/api/v1/auth/login
+        Message: OLE IDispatch exception code 0 from msxml6.dll: El servidor devolvió una respuesta no válida o no reconocida
+..
+        ----------------------------------------        [20251021152256] POST https://localhost:7124/api/v1/auth/login
+        Payload:         {
+            "Username": "admin",
+            "Password": "Amin123!"
+        }
+        Status: 401
+        Response: {"Type":"https://tools.ietf.org.html/rfc7235#section-3.1","Title":"Unauthorized","Status":401,"Detail":"Usuario o contraseña inválidos","Instance":"/api/v1/auth/login"}
+        ----------------------------------------        [20251021152536] POST http://localhost:5245/api/v1/auth/login
+        Payload:         {
+            "Username": "admin",
+            "Password": "Admin123!"
+        }
+        Status: 200
+        Response: {"Success":true,"Data":{"Token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiYWRtaW4iLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjEiLCJzdWIiOiJhZG1pbiIsImp0aSI6Ijc2ZTM0ZDUyLTA4MDktNGE4ZC04NWZmLTE3YTA4NjMyZjg4MiIsImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6IkFkbWluaXN0cmFkb3IiLCJleHAiOjE3NjExMDcxMzYsImlzcyI6IlBlZGlkb3NBUEkiLCJhdW...
+        ----------------------------------------        [20251021152826] POST http://localhost:5245/api/v1/auth/login
+        Payload:         {
+            "Username": "admin",
+            "Password": "Admin123!"
+        }
+        Status: 200
+        Response: {"Success":true,"Data":{"Token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiYWRtaW4iLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjEiLCJzdWIiOiJhZG1pbiIsImp0aSI6IjZlNjAyMDBlLWE0YzktNDE0YS1iOTA2LTAwM2NkZTE0NTQzNSIsImh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vd3MvMjAwOC8wNi9pZGVudGl0eS9jbGFpbXMvcm9sZSI6IkFkbWluaXN0cmFkb3IiLCJleHAiOjE3NjExMDczMDYsImlzcyI6IlBlZGlkb3NBUEkiLCJhdW...
+        ----------------------------------------        [20251021152943] POST http://localhost:5245/api/v1/auth/login
+        Payload:         {
+            "Username": "admin",
+            "Password": "Admoin123!"
+        }
+        Status: 401
+        Response: {"Type":"https://tools.ietf.org.html/rfc7235#section-3.1","Title":"Unauthorized","Status":401,"Detail":"Usuario o contraseña inválidos","Instance":"/api/v1/auth/login"}
+        ----------------------------------------

@@ -1,0 +1,6 @@
+@Pedidos_IA_HostAddress = http://localhost:5245
+
+GET {{Pedidos_IA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
